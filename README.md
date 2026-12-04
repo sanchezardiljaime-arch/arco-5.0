@@ -1,6 +1,6 @@
 # Arco 5.0
 
-![Arco 5.0](media/arco_portada.png)
+![Arco 5.0](arco_portada.png)
 
 **Primero mira. Después suelda.**
 
@@ -9,7 +9,7 @@ Un brazo robótico de soldadura MIG que ve cada pieza antes de tocarla, decide s
 Finalista de **SMART Industry 5.0 Dual** (CEEIC e Info Región de Murcia), con la final celebrada en Metalmecánicas Herjimar en noviembre de 2026.
 
 <p align="center">
-  <img src="media/arco_final_herjimar.jpg" width="80%" alt="Arco 5.0 en la final de SMART Industry 5.0 Dual" />
+  <img src="arco_final_herjimar.jpg" width="80%" alt="Arco 5.0 en la final de SMART Industry 5.0 Dual" />
 </p>
 
 ---
@@ -33,10 +33,10 @@ Escanea la junta, calcula el cordón, una IA supervisora responde **OK**, **DUDA
 > **Sin OK no hay arco.**
 
 <p align="center">
-  <img src="media/arco_pase_vacio.gif" width="300" alt="Pase en vacío sobre la junta en V" />
+  <img src="arco_pase_vacio.gif" width="300" alt="Pase en vacío sobre la junta en V" />
 </p>
 
-**Junta en V:** [escaneo](media/arco_v_escaneo.mp4) · [pase en vacío](media/arco_v_pase_vacio.mp4) &nbsp;|&nbsp; **Junta en T:** [escaneo](media/arco_t_escaneo.mp4) · [pase en vacío](media/arco_t_pase_vacio.mp4) &nbsp;|&nbsp; **IA:** [responde DUDA y frena el proceso](media/arco_ia_duda.mp4)
+**Junta en V:** [escaneo](arco_v_escaneo.mp4) · [pase en vacío](arco_v_pase_vacio.mp4) &nbsp;|&nbsp; **Junta en T:** [escaneo](arco_t_escaneo.mp4) · [pase en vacío](arco_t_pase_vacio.mp4) &nbsp;|&nbsp; **IA:** [responde DUDA y frena el proceso](arco_ia_duda.mp4)
 
 Otra pieza, otro cordón. La misma máquina, sin reprogramarla.
 
@@ -50,8 +50,8 @@ Otra pieza, otro cordón. La misma máquina, sin reprogramarla.
 | **1** | expediente por cordón, listo para **TRAZA**, nuestro sistema de trazabilidad |
 
 <p align="center">
-  <img src="media/arco_cabezal.jpg" width="49%" alt="La punta del brazo" />
-  <img src="media/arco_estructura.jpg" width="49%" alt="Estructura impresa en 3D" />
+  <img src="arco_cabezal.jpg" width="49%" alt="La punta del brazo" />
+  <img src="arco_estructura.jpg" width="49%" alt="Estructura impresa en 3D" />
 </p>
 
 ## Hacia dónde vamos
